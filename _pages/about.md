@@ -32,4 +32,3 @@ redirect_from:
 #### ✨ Contact
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/paraskevasleivadaros)
 [![Mail](https://skillicons.dev/icons?i=gmail)](mailto:paraskevasleivadaros@gmail.com)
-[![X](https://skillicons.dev/icons?i=twitter)](https://x.com/parasleivadaros)
