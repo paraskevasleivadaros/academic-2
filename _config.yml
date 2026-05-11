@@ -51,23 +51,23 @@ author:
 
   # Social media
   bluesky          : # "parasleivadaros.bsky.social" # "bsky.app" # Replace this with you Bluesky username
-  facebook         : # "parasleivadaros"
+  facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : # "paraskevasleivadaros"
+  instagram        : # Username
   lastfm           : # Username
   linkedin         : "paraskevasleivadaros"
   mastodon         : # URL
-  medium           : # "https://medium.com/@paraskevasleivadaros"
+  medium           : # Username
   pinterest        : # Username
   soundcloud       : # Username
   steam            : # Username
   telegram         : # URL
   tumblr           : # Username
-  twitter          : "parasleivadaros"
+  twitter          : # Username
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
