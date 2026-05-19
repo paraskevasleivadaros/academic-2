@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-🙋‍♂️ Hi, I’m Paraskevas, a Cloud Operations Engineer at [DigitalOcean](https://digitalocean.com), based in Amsterdam 🇳🇱
+🙋‍♂️ Hi, I’m Paraskevas, a Cloud Operations Engineer at [DigitalOcean](https://digitalocean.com)
 
 🌱 I use [Ecosia](https://www.ecosia.org) as my search engine to help plant trees with every search
 
